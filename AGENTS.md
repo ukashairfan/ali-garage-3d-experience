@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Ali Garage site structure
+- Scroll tour frames are CDN asset pointers in `src/assets/frames/` (extracted from the owner's video at 12fps); read them only through `src/lib/frames.ts`. Why: one sorted source of frame URLs.
+- Tour steps and their frame ranges live in `src/lib/journey.ts`; contact details in `src/lib/site.ts`. Why: copy and timing change without touching the canvas code.
+- `src/components/site/Journey.tsx` updates canvas and overlays imperatively in one requestAnimationFrame loop, never with React state per frame. Why: smooth scrolling.
