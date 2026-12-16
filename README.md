@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# ALi Garage 3D Experience
+
+I want you to create a stunning 3d animation website using this video, use its frames, it is a car garage websitenamed as ALi Garage, add all the details, accordingly and the data in website should be according to the video steps. Also apply Ultra smooth effect and make frames move smoothly. the website's theme should be according to vidoe colors
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/fd00e928-353c-4e64-93f2-1f42c55fb15a).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
